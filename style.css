@@ -1,0 +1,93 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+/* Header */
+.header {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Blog Cards */
+.blog {
+  flex: 3;
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  width: 30%;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  background: blue;
+  color: white;
+  padding: 5px 10px;
+  text-decoration: none;
+}
+
+.card a:hover {
+  background: darkblue;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 1;
+  background: white;
+  padding: 15px;
+}
+
+/* Blog Content Page */
+.blog-content {
+  padding: 20px;
+  background: white;
+  margin: 20px;
+}
+
+/* Footer */
+.footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .blog {
+    flex-direction: column;
+  }
+
+  .card {
+    width: 100%;
+  }
+}
